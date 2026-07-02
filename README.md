@@ -8,7 +8,7 @@
 - `site/app.js` - scripted-бот и сценарии.
 - `site/styles.css` - презентационный интерфейс.
 - `tests/app.test.mjs` - проверки scripted-логики.
-- `.github/workflows/deploy-pages.yml` - деплой на GitHub Pages.
+- `.github/workflows/ci.yml` - проверка scripted-логики.
 
 ## Локальный запуск
 
@@ -33,4 +33,4 @@ npm test
 
 ## Деплой
 
-После пуша в `main` GitHub Actions публикует содержимое папки `site` через GitHub Pages.
+Публичная версия публикуется из ветки `gh-pages`, где файлы из `site` лежат в корне сайта.
