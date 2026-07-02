@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Сбер-аура | Пилотное демо</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar" aria-label="Статус пилотного демо">
+        <div class="brand">
+          <div class="device-mark" aria-hidden="true"></div>
+          <div>
+            <p>пилотный сервис</p>
+            <h1>Сбер-аура</h1>
+          </div>
+        </div>
+        <section class="summary" aria-label="Сводка демо">
+          <span data-summary-family>Сберовы</span>
+          <span data-summary-profiles>4 профиля</span>
+          <span data-summary-services>12 сервисов</span>
+          <span data-summary-memory>local-first</span>
+        </section>
+      </header>
+
+      <section class="hero-panel" aria-label="Главный сценарий">
+        <div class="hero-copy">
+          <p data-hero-lead>Семейный брифинг</p>
+          <h2 data-hero-title>Что сегодня важного?</h2>
+          <span data-hero-copy></span>
+          <button class="primary-action" type="button" data-cta>Открыть план дня</button>
+        </div>
+        <div class="aura-device" aria-label="Визуализация домашней приставки Сбер-аура">
+          <div class="aura-device__body">
+            <span></span>
+          </div>
+          <p>локальная семейная память</p>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="side-panel" aria-label="Профили семьи">
+          <div class="section-heading">
+            <p>семья</p>
+            <h2>Сберовы</h2>
+          </div>
+          <div class="profiles" data-family></div>
+        </aside>
+
+        <section class="chat-panel" aria-label="Диалог с Аурой">
+          <div class="chat-panel__head">
+            <div>
+              <p>scripted demo</p>
+              <h2>Голосовой агент</h2>
+            </div>
+            <div class="toolbar">
+              <button type="button" data-pitch-mode title="Запустить короткую последовательность сцен">
+                <span aria-hidden="true">▶</span>
+                Питч-режим
+              </button>
+              <button type="button" data-reset title="Очистить диалог">
+                <span aria-hidden="true">↺</span>
+                Сброс
+              </button>
+            </div>
+          </div>
+
+          <div class="scenario-grid" data-scenarios aria-label="Кнопки сценариев"></div>
+
+          <div class="chat-log" data-chat-log aria-live="polite"></div>
+
+          <form class="chat-form" data-chat-form>
+            <input data-chat-input type="text" placeholder="Например: Аура, что сегодня важного?" aria-label="Вопрос для Ауры">
+            <button type="submit">Спросить</button>
+          </form>
+        </section>
+
+        <aside class="insight-panel" aria-label="Живая память семьи">
+          <div class="section-heading">
+            <p>сигналы</p>
+            <h2>Контекст семьи</h2>
+          </div>
+          <div class="signal-grid" data-cards></div>
+
+          <div class="section-heading section-heading--spaced">
+            <p>rag-память</p>
+            <h2>Что использовала Аура</h2>
+          </div>
+          <div class="memory-list" data-memory></div>
+
+          <div class="section-heading section-heading--spaced">
+            <p>коннекторы</p>
+            <h2>Экосистема</h2>
+          </div>
+          <div class="service-list" data-services></div>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>
